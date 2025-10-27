@@ -1,0 +1,76 @@
+body {
+    background-image: url("image.png");
+    background-repeat: repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 5rem;
+    color: rgb(245, 5, 5);
+    text-shadow: 3px 3px rgb(81, 18, 18);
+    box-shadow: 3px 3px rgb(164, 77, 77);
+}
+
+button {
+    font-size: 7.5rem;
+    background-color: rgba(35, 21, 3, 0.646);
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+#choices button:hover {
+    background-color: rgba(226, 211, 191, 0.646);
+}
+
+#playerresult {
+    font-weight: bold;
+    font-size: 4rem;
+    margin: 5px;
+    width: 1000px;
+    background-color: rgba(171, 176, 180, 0.644);
+}
+
+#computerresult {
+    font-weight: bold;
+    font-size: 4rem;
+    margin: 5px;
+    width: 1000px;
+    background-color: rgba(171, 176, 180, 0.644);
+}
+
+#displayresult {
+    font-size: 5rem;
+    margin: 30px;
+}
+
+.greentxt {
+    color: green;
+}
+
+.redtxt {
+    color: red;
+}
+
+.scores {
+    font-size: 2rem;
+    font-weight: 10px;
+    color: rgb(75, 68, 60);
+}
+
+#playerscore {
+    color: green;
+}
+
+#computerscore {
+    color: red;
+}
+
+
+}
